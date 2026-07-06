@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salzer Software | Web Design & AI — Melbourne, FL</title>
+    <title>Salzer Software | Websites, Automation & Custom Software — Brevard County, FL</title>
 
     <!-- Standard favicon -->
     <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
@@ -18,14 +18,14 @@
 
     <!-- SEO Meta Tags -->
     <meta name="theme-color" content="#0a0e27">
-    <meta name="description" content="Melbourne, FL web design, SEO, mobile apps & AI development. Professional websites for Space Coast & Brevard County businesses. Free consultation.">
-    <meta name="keywords" content="web design Melbourne FL, SEO Brevard County, mobile app development, AI software development, Space Coast web design, website design Florida, Indialantic, custom software, AI consulting, small business website">
+    <meta name="description" content="Websites, automation, workflow tools, and custom software for Brevard County small businesses. Based in Indialantic, FL — honest estimates, no agency overhead.">
+    <meta name="keywords" content="web design Brevard County, small business website Melbourne FL, website refresh Space Coast, workflow automation, local SEO Brevard, custom software Florida, AI consulting, Indialantic web designer">
     <meta name="author" content="Salzer Software">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Salzer Software — The Space Coast's AI Studio">
-    <meta property="og:description" content="Melbourne, FL web design, SEO, mobile apps & AI development. Professional websites for Space Coast & Brevard County businesses. Free consultation.">
+    <meta property="og:title" content="Salzer Software — Websites & Custom Software for Small Businesses">
+    <meta property="og:description" content="Websites, automation, workflow tools, and custom software for Brevard County small businesses. Honest estimates, no agency overhead.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://salzersoftware.com">
     <meta property="og:image" content="https://salzersoftware.com/img/logo/salzer-ai-logo-white-bg-solid-cropped-transparent.png">
@@ -34,8 +34,8 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Salzer Software — The Space Coast's AI Studio">
-    <meta name="twitter:description" content="Melbourne, FL web design, SEO, mobile apps & AI development. Professional websites for Space Coast & Brevard County businesses. Free consultation.">
+    <meta name="twitter:title" content="Salzer Software — Websites & Custom Software for Small Businesses">
+    <meta name="twitter:description" content="Websites, automation, workflow tools, and custom software for Brevard County small businesses. Honest estimates, no agency overhead.">
     <meta name="twitter:image" content="https://salzersoftware.com/img/logo/salzer-ai-logo-white-bg-solid-cropped-transparent.png">
 
     <!-- Canonical URL -->
@@ -56,13 +56,13 @@
             "@context": "https://schema.org",
             "@type": "ProfessionalService",
             "name": "Salzer Software",
-            "description": "Web design, SEO optimization, mobile app development, AI integration, and custom software for Brevard County businesses and clients nationwide. The Space Coast's AI Studio, based in Indialantic, FL.",
+            "description": "Websites, automation, workflow tools, and custom software for Brevard County small businesses. Based in Indialantic, FL — built by a senior software consultant without the bloated agency process.",
             "url": "https://salzersoftware.com",
             "logo": "https://salzersoftware.com/img/logo/salzer-ai-logo-white-bg-solid-cropped-transparent.png",
             "image": "https://salzersoftware.com/img/logo/salzer-ai-logo-white-bg-solid-cropped-transparent.png",
             "email": "hello@salzersoftware.com",
             "priceRange": "$$",
-            "slogan": "The Space Coast's AI Studio",
+            "slogan": "Practical software help for small businesses",
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Indialantic",
@@ -119,15 +119,15 @@
             ],
             "serviceType": [
                 "Web Design",
-                "Website Development",
-                "SEO Optimization",
-                "Mobile App Development",
-                "AI Software Development",
-                "AI Integration",
+                "Small Business Websites",
+                "Website Refresh",
+                "Local SEO",
+                "Workflow Automation",
                 "Custom Software Development",
-                "Data Analytics",
-                "Process Automation",
-                "Enterprise AI Consulting"
+                "AI Consulting",
+                "Forms & Lead Capture",
+                "Dashboards & Reporting",
+                "System Integrations"
             ]
         }
     </script>
@@ -851,17 +851,19 @@
 
         .pricing-price {
             font-family: 'Syne', sans-serif;
-            font-size: 3.5rem;
+            font-size: 2.4rem;
             font-weight: 800;
             color: var(--electric-orange);
             margin-bottom: 0.25rem;
-            line-height: 1;
+            line-height: 1.1;
         }
 
         .pricing-price-note {
             color: var(--text-dim);
             font-size: 0.95rem;
             margin-bottom: 1.75rem;
+            word-wrap: break-word;
+            line-height: 1.5;
         }
 
         .pricing-cta {
@@ -1426,6 +1428,13 @@
             color: var(--neon-blue);
         }
 
+        /* Good Fit grid in How I Work section */
+        .good-fit-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
         /* Responsive */
         @media (max-width: 768px) {
             .nav-menu {
@@ -1498,7 +1507,7 @@
             }
 
             .pricing-price {
-                font-size: 2.8rem;
+                font-size: 2rem;
             }
 
             .pricing-cta {
@@ -1520,6 +1529,10 @@
             .case-study-card {
                 grid-template-columns: 1fr;
                 gap: 2rem;
+            }
+
+            .good-fit-grid {
+                grid-template-columns: 1fr;
             }
 
             .testimonial-quote {
@@ -1562,6 +1575,95 @@
                 font-size: 0.85rem;
             }
         }
+
+        /* Print / PDF readability */
+        @media print {
+            .bg-animation,
+            .hero-visual,
+            .mobile-menu-toggle,
+            .skip-link,
+            .logo-evolution img {
+                display: none !important;
+            }
+
+            body {
+                background: #ffffff;
+                color: #111111;
+                font-size: 11pt;
+            }
+
+            nav {
+                position: static;
+                background: none;
+                border-bottom: 1px solid #cccccc;
+                backdrop-filter: none;
+            }
+
+            /* Show business name as text in print instead of logo image */
+            .logo-evolution::before {
+                content: 'Salzer Software';
+                font-family: 'Syne', sans-serif;
+                font-weight: 700;
+                font-size: 1.2rem;
+                color: #111111;
+            }
+
+            .hero {
+                min-height: auto !important;
+                padding-top: 1rem !important;
+            }
+
+            .hero,
+            .services,
+            .pricing-section,
+            .testimonial-section,
+            .case-study-section,
+            .contact {
+                padding: 1.5rem 0;
+                background: none !important;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .good-fit-grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            .pricing-card,
+            .service-card,
+            .case-study-card,
+            .testimonial-card {
+                border: 1px solid #cccccc !important;
+                background: none !important;
+                box-shadow: none !important;
+                break-inside: avoid;
+            }
+
+            .gradient-text,
+            .pricing-header h2,
+            .section-title h2,
+            .contact h2 {
+                -webkit-text-fill-color: #111111 !important;
+                background: none !important;
+                color: #111111 !important;
+            }
+
+            .btn-consultation,
+            .pricing-cta,
+            .pricing-custom-cta,
+            .contact-link {
+                background: none !important;
+                border: 1px solid #111111 !important;
+                color: #111111 !important;
+                box-shadow: none !important;
+            }
+
+            a[href]::after {
+                content: none;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1580,10 +1682,11 @@
                 <span aria-hidden="true"></span>
             </button>
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#pricing">Websites</a></li>
                 <li><a href="#services">Services</a></li>
-                <li><a href="#work">Our Work</a></li>
-                <li><a href="#contact">Connect</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#how-i-work">How I Work</a></li>
+                <li><a href="#work">Work Samples</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -1595,24 +1698,25 @@
         <div class="hero-grid">
             <div class="hero-content">
                 <h1>
-                    <span class="gradient-text">AI-Powered</span><br>
-                    Software Studio
+                    Websites, Automation &<br>
+                    <span class="gradient-text">Custom Software</span><br>
+                    for Small Businesses
                 </h1>
-                <p class="tagline">&lt;/&gt; Web Design & AI — Melbourne, FL</p>
+                <p class="tagline">Melbourne, Space Coast, Brevard County & Beyond</p>
 
                 <div class="feature-pills">
-                    <div class="pill">🌐 Web Design</div>
-                    <div class="pill">📱 Mobile Apps</div>
-                    <div class="pill">🔍 SEO</div>
-                    <div class="pill">🧠 AI Integration</div>
-                    <div class="pill">💻 Custom Software</div>
+                    <div class="pill">🌐 Small Business Websites</div>
+                    <div class="pill">🔄 Workflow Automation</div>
+                    <div class="pill">🔍 Local SEO</div>
+                    <div class="pill">🧠 AI & Custom Software</div>
+                    <div class="pill">📋 Forms & Integrations</div>
                 </div>
 
-                <a href="mailto:hello@salzersoftware.com?subject=Free%20Consultation%20Request&body=Hi%20Salzer%20Software%2C%0A%0AI'm%20interested%20in%20learning%20how%20you%20can%20help%20my%20business.%20I'd%20like%20to%20schedule%20a%20free%2030-minute%20consultation%20to%20discuss%3A%0A%0A-%20What%20I%20need%3A%20%5Bwebsite%2C%20app%2C%20AI%2C%20etc.%5D%0A-%20My%20current%20challenges%3A%20%5BBriefly%20describe%5D%0A-%20Timeline%3A%20%5BWhen%20you're%20looking%20to%20start%5D%0A%0AMy%20availability%20for%20a%20call%3A%0A%5BSuggest%20a%20few%20times%5D%0A%0AThank%20you!%0A%0AName%3A%0ACompany%3A%0APhone%3A" class="btn-consultation">
-                    🚀 Schedule Your Free 30-Min Consultation
+                <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="btn-consultation">
+                    📋 Request a Free Estimate
                 </a>
 
-                <p class="consultation-note">No commitment required. Let's explore what's possible for your business.</p>
+                <p class="consultation-note">No pressure. I'll take a look and tell you honestly what makes sense, what doesn't, and what it would likely cost.</p>
             </div>
 
             <div class="hero-visual">
@@ -1657,182 +1761,296 @@
     <!-- Services Section -->
     <section class="services" id="services">
         <div class="section-title">
-            <h2>What We Build</h2>
-            <p>From websites to enterprise AI — software that moves your business forward</p>
+            <h2>What I Can Help With</h2>
+            <p>Most small businesses don't need a huge platform. They need a cleaner website, a better way to collect leads, or a simpler process — built and priced right.</p>
         </div>
 
         <div class="service-grid">
             <div class="service-card">
                 <div class="service-header">
                     <div class="service-icon">🌐</div>
-                    <h3 class="service-title">Web Design & Development</h3>
+                    <h3 class="service-title">Small Business Websites</h3>
                 </div>
                 <p class="service-desc">
-                    Clean, fast, professional websites designed to help turn visitors into leads. Hand-coded for performance — no bloated templates, no WordPress maintenance headaches. From single-page sites to full multi-page builds.
+                    Clean, performance-minded websites that make it easier for local customers to understand your business and contact you. Custom-built and lightweight — no bloated page builders, no WordPress maintenance headaches.
                 </p>
                 <div class="tech-stack">
                     <span class="tech">HTML/CSS</span>
                     <span class="tech">JavaScript</span>
-                    <span class="tech">React</span>
-                    <span class="tech">Responsive</span>
                     <span class="tech">Mobile-First</span>
+                    <span class="tech">Performance-Minded</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-header">
+                    <div class="service-icon">🔧</div>
+                    <h3 class="service-title">Website Refreshes</h3>
+                </div>
+                <p class="service-desc">
+                    Already have a site that looks dated, loads slowly, or just isn't making it easy for visitors to contact you? A targeted refresh can clean up the layout, sharpen the messaging, add better calls-to-action, and fix technical issues — without starting from scratch.
+                </p>
+                <div class="tech-stack">
+                    <span class="tech">Copy & Layout</span>
+                    <span class="tech">Performance</span>
+                    <span class="tech">CTA Improvements</span>
+                    <span class="tech">Technical Fixes</span>
                 </div>
             </div>
 
             <div class="service-card">
                 <div class="service-header">
                     <div class="service-icon">🔍</div>
-                    <h3 class="service-title">SEO & Local Search</h3>
+                    <h3 class="service-title">Local SEO Foundations</h3>
                 </div>
                 <p class="service-desc">
-                    Help your business show up for customers already searching for you. On-page SEO, structured data, Google Business Profile optimization, and page speed tuning — built into every project and available as ongoing care.
+                    Help your website become easier for search engines and local customers to understand. Includes page titles, meta descriptions, schema markup, sitemap, analytics, Google Search Console setup and submission, Google Business Profile guidance, and basic performance improvements — built into new sites and available as a standalone service.
                 </p>
                 <div class="tech-stack">
-                    <span class="tech">Schema_Markup</span>
-                    <span class="tech">Google_Business</span>
+                    <span class="tech">Schema Markup</span>
+                    <span class="tech">Google Business Profile</span>
+                    <span class="tech">Search Console</span>
                     <span class="tech">PageSpeed</span>
-                    <span class="tech">Local_SEO</span>
+                    <span class="tech">Local Structure</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-header">
+                    <div class="service-icon">📋</div>
+                    <h3 class="service-title">Forms & Lead Capture</h3>
+                </div>
+                <p class="service-desc">
+                    A contact form that just sends an email often isn't enough. I can set up structured intake forms, quote request flows, appointment requests, and simple lead routing so the right information gets to the right place without extra manual work.
+                </p>
+                <div class="tech-stack">
+                    <span class="tech">Lead Forms</span>
+                    <span class="tech">Email Routing</span>
+                    <span class="tech">Integrations</span>
                     <span class="tech">Analytics</span>
                 </div>
             </div>
 
             <div class="service-card">
                 <div class="service-header">
-                    <div class="service-icon">📱</div>
-                    <h3 class="service-title">Mobile App Development</h3>
+                    <div class="service-icon">⚙️</div>
+                    <h3 class="service-title">Workflow Automation</h3>
                 </div>
                 <p class="service-desc">
-                    Native and cross-platform mobile apps for iOS and Android. From internal business tools to customer-facing products — built for performance, usability, and long-term maintainability.
+                    If your team is copying data between spreadsheets, sending the same emails by hand, or managing things manually that could be automated — there's usually a practical fix. I'll help you identify what's worth automating and build something practical and maintainable.
                 </p>
                 <div class="tech-stack">
-                    <span class="tech">React_Native</span>
-                    <span class="tech">iOS</span>
-                    <span class="tech">Android</span>
-                    <span class="tech">Cross-Platform</span>
+                    <span class="tech">Process Mapping</span>
+                    <span class="tech">Automation</span>
+                    <span class="tech">Tool Integrations</span>
+                    <span class="tech">Scheduling</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-header">
+                    <div class="service-icon">🔗</div>
+                    <h3 class="service-title">Custom Tools & Integrations</h3>
+                </div>
+                <p class="service-desc">
+                    When the tools you already use don't talk to each other, or you need something that doesn't quite exist off the shelf, I can build a lightweight custom solution — an internal portal, a client-facing tool, or a data connection between systems.
+                </p>
+                <div class="tech-stack">
+                    <span class="tech">.NET</span>
+                    <span class="tech">Python</span>
+                    <span class="tech">Node.js</span>
+                    <span class="tech">APIs</span>
                 </div>
             </div>
 
             <div class="service-card">
                 <div class="service-header">
                     <div class="service-icon">🧠</div>
-                    <h3 class="service-title">AI Integration & Consulting</h3>
+                    <h3 class="service-title">AI & Software Consulting</h3>
                 </div>
                 <p class="service-desc">
-                    Practical AI that solves real problems — not hype. We build intelligent automation, predictive analytics, and AI-powered workflows using the right tools for your specific business needs.
+                    A lot of businesses are curious about AI but aren't sure what's actually useful for their situation. I can give you a straight assessment — what fits your workflow, what doesn't, and what it would realistically take to build something worth having.
                 </p>
                 <div class="tech-stack">
                     <span class="tech">OpenAI</span>
                     <span class="tech">Anthropic</span>
-                    <span class="tech">Relevance_AI</span>
-                    <span class="tech">Custom_Models</span>
-                    <span class="tech">Automation</span>
+                    <span class="tech">AI Workflows</span>
+                    <span class="tech">Practical AI</span>
                 </div>
             </div>
 
             <div class="service-card">
                 <div class="service-header">
-                    <div class="service-icon">⚙️</div>
-                    <h3 class="service-title">Custom Software & Data</h3>
+                    <div class="service-icon">📊</div>
+                    <h3 class="service-title">Dashboards & Reporting</h3>
                 </div>
                 <p class="service-desc">
-                    From concept to deployment — scalable applications, data pipelines, system integrations, and enterprise platforms. Modern architecture, clean code, and solutions that grow with your business.
+                    If your business data is scattered across spreadsheets, apps, and email — a focused dashboard can pull it together into something actually useful. I build practical reporting tools sized for small teams, not enterprise IT budgets.
                 </p>
                 <div class="tech-stack">
-                    <span class="tech">.NET</span>
-                    <span class="tech">Python</span>
-                    <span class="tech">Node.js</span>
+                    <span class="tech">Data Pipelines</span>
+                    <span class="tech">Visualizations</span>
                     <span class="tech">Snowflake</span>
-                    <span class="tech">Cloud_Native</span>
+                    <span class="tech">Automated Reports</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Pricing / Quick-Win Section -->
+    <!-- Pricing Section -->
     <section class="pricing-section" id="pricing">
         <div class="pricing-container">
             <div class="pricing-header">
-                <h2>Get Online Fast</h2>
-                <p>A professional website your business deserves — built right, built with SEO foundations.</p>
+                <h2>Pricing</h2>
+                <p>Ranges to set expectations — exact scope determines final cost. Clear scope, clear pricing, no surprise invoices.</p>
             </div>
 
             <div class="pricing-cards">
 
+                <!-- Local Starter -->
                 <div class="pricing-card">
                     <div class="pricing-left">
                         <div class="pricing-label">Starter</div>
-                        <div class="pricing-name">Starter Site</div>
-                        <div class="pricing-price">$1,249</div>
-                        <div class="pricing-price-note">Base package · One-time build fee · No required monthly plan.</div>
-                        <a href="mailto:hello@salzersoftware.com?subject=Starter%20Site%20Inquiry&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20the%20Starter%20Site%20for%20my%20business.%0A%0ABusiness%20Name%3A%0AWebsite%20(if%20any)%3A%0AWhat%20we%20do%3A%0A%0AThanks!" class="pricing-cta">
-                            Get Started →
+                        <div class="pricing-name">Local Starter Website</div>
+                        <div class="pricing-price">$995–$1,500</div>
+                        <div class="pricing-price-note">One-time build · No required monthly plan · Applies when logo, copy, and business details are ready to go</div>
+                        <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20Local%20Starter%20Website%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="pricing-cta">
+                            Request a Free Estimate →
                         </a>
                     </div>
                     <div class="pricing-right">
-                        <div class="pricing-includes-title">What's included:</div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Custom single-page website — clean, fast, professional</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Mobile-friendly design</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Basic copy cleanup & contact CTA</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Basic local SEO — meta tags, schema, sitemap, Google Search Console setup</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Analytics setup & Search Console submission</span></div>
+                        <div class="pricing-includes-title">Best for:</div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Very simple one-page or small brochure-style sites</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Business already has a logo, finalized content, and a clear service offering — minimal back-and-forth needed</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Mobile-friendly, fast, and professional</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Basic local SEO setup — page titles, meta descriptions, schema markup, sitemap, analytics, and Google Search Console setup/submission</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Analytics setup</span></div>
                         <div class="pricing-feature"><span class="check">✓</span><span>No CMS · No WordPress headaches</span></div>
                     </div>
                 </div>
 
+                <!-- Small Business Website -->
                 <div class="pricing-card secondary">
                     <div class="pricing-left">
-                        <div class="pricing-label">Good fit for most small businesses</div>
-                        <div class="pricing-name">Business Website</div>
-                        <div class="pricing-price">from $3,500</div>
+                        <div class="pricing-label">Most popular</div>
+                        <div class="pricing-name">Small Business Website</div>
+                        <div class="pricing-price">$2,500–$5,000</div>
                         <div class="pricing-price-note">One-time build · Multi-page · No required monthly plan</div>
-                        <a href="mailto:hello@salzersoftware.com?subject=Business%20Website%20Inquiry&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20a%20Business%20Website%20for%20my%20business.%0A%0ABusiness%20Name%3A%0AWebsite%20(if%20any)%3A%0AWhat%20we%20do%3A%0ANumber%20of%20pages%20needed%3A%0A%0AThanks!" class="pricing-cta">
-                            Get a Quote →
+                        <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20Small%20Business%20Website%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="pricing-cta">
+                            Request a Free Estimate →
                         </a>
                     </div>
                     <div class="pricing-right">
                         <div class="pricing-includes-title">What's included:</div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>4–7 custom pages — Home, About, Services, Contact, FAQ & more</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Conversion-focused copy & layout</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Full local SEO structure — service & location pages</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Schema markup, analytics & Search Console</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Google Business Profile support</span></div>
-                        <div class="pricing-feature"><span class="check">✓</span><span>Lead form tracking & contact CTAs</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Multi-page site — Home, About, Services, Contact & more</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Stronger service positioning & conversion-focused layout</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Forms, analytics, and better local SEO structure</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Schema markup, Google Business Profile guidance</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Lead form tracking & clear contact CTAs</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Search Console setup & submission</span></div>
+                    </div>
+                </div>
+
+                <!-- Website Refresh -->
+                <div class="pricing-card">
+                    <div class="pricing-left">
+                        <div class="pricing-label">Existing site</div>
+                        <div class="pricing-name">Website Refresh / Tune-Up</div>
+                        <div class="pricing-price">$750–$2,000</div>
+                        <div class="pricing-price-note">Depends on scope · No required monthly plan</div>
+                        <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20Website%20Refresh%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="pricing-cta">
+                            Request a Free Estimate →
+                        </a>
+                    </div>
+                    <div class="pricing-right">
+                        <div class="pricing-includes-title">Good for sites that need:</div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Cleanup, modernization, or better messaging</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Stronger calls-to-action and lead capture</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Technical fixes — speed, mobile, broken elements</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Local SEO improvements</span></div>
+                        <div class="pricing-feature"><span class="check">✓</span><span>Better structure without a full rebuild</span></div>
                     </div>
                 </div>
 
             </div>
 
+            <!-- Custom / AI / Software -->
+            <div class="pricing-custom-note" style="margin-top: 1.5rem;">
+                <div>
+                    <strong>Automation, AI & Custom Software — Quoted after review</strong>
+                    For businesses with manual workflows, spreadsheets, disconnected tools, reporting needs, dashboards, portals, or practical AI use cases. I'll review what you have, tell you what's realistic, and give you a clear estimate or next-step recommendation.
+                </div>
+                <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="pricing-custom-cta">Email Matthew →</a>
+            </div>
+
+            <!-- Care Plans -->
             <div class="care-plan-addon" style="margin-top: 1.5rem;">
                 <div class="care-plan-left">
                     <span class="care-plan-icon">🛡️</span>
                     <div>
-                        <div class="care-plan-name">Optional Care — Basic</div>
-                        <div class="care-plan-desc">Hosting, SSL, uptime monitoring & minor updates</div>
+                        <div class="care-plan-name">Optional Website Care — $99–$249/mo</div>
+                        <div class="care-plan-desc">Light ongoing help: small edits, basic monitoring, technical support, and optional SEO check-ins. Completely optional — your site is yours whether or not you sign up.</div>
                     </div>
                 </div>
-                <div class="care-plan-price">$99<span>/mo</span></div>
+                <div class="care-plan-price">$99–$249<span>/mo</span></div>
             </div>
 
-            <div class="care-plan-addon" style="margin-top: 0.75rem;">
-                <div class="care-plan-left">
-                    <span class="care-plan-icon">📈</span>
-                    <div>
-                        <div class="care-plan-name">Optional Care — Growth</div>
-                        <div class="care-plan-desc">Basic care + light SEO, analytics review, content tweaks & GBP support</div>
+            <p class="pricing-note">Pricing ranges are for general guidance. Final pricing depends on scope, content readiness, number of pages, design needs, forms, integrations, launch support, and any third-party tools or services. A written estimate or proposal will define the actual scope and cost.</p>
+
+            <p class="pricing-note" style="margin-top: 0.75rem; border-top: 1px solid rgba(0,212,255,0.1); padding-top: 0.75rem;">Local SEO setup includes technical and on-page best practices such as page structure, metadata, schema markup, sitemap, Search Console setup, and basic performance and accessibility improvements. Search rankings, traffic, and leads are not guaranteed.</p>
+
+        </div>
+    </section>
+
+    <!-- How I Work Section -->
+    <section class="services" id="how-i-work" style="background: var(--dark-bg);">
+        <div class="section-title">
+            <h2>How I Work</h2>
+            <p>Practical, clearly scoped projects. No bloated process, no surprise invoices.</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto;">
+
+            <div style="background: rgba(0,212,255,0.05); border: 1px solid rgba(0,212,255,0.2); border-radius: 16px; padding: 2.5rem; margin-bottom: 2rem; line-height: 1.8; color: var(--text-dim); font-size: 1.05rem;">
+                <p style="margin-bottom: 1.25rem;">I keep projects practical and clearly scoped. For small businesses, that usually means starting with the simplest useful version first — a clean website, a better lead form, a simple automation, or a focused workflow improvement.</p>
+                <p>I don't push unnecessary monthly contracts, complicated software builds, or trendy AI features unless they actually fit the business need. If something isn't worth doing, I'll tell you.</p>
+            </div>
+
+            <div class="good-fit-grid">
+
+                <div style="background: rgba(0,212,255,0.05); border: 1px solid rgba(0,212,255,0.25); border-radius: 16px; padding: 2rem;">
+                    <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-light); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.6rem;">
+                        <span style="color: #00d4ff;">✓</span> Good fit
                     </div>
+                    <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.85rem; color: var(--text-dim); font-size: 0.95rem;">
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: #00d4ff; flex-shrink: 0;">→</span> Small businesses that need a cleaner website or stronger local presence</li>
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: #00d4ff; flex-shrink: 0;">→</span> Businesses using too many spreadsheets or manual processes</li>
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: #00d4ff; flex-shrink: 0;">→</span> Owners who want honest technical guidance before spending money</li>
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: #00d4ff; flex-shrink: 0;">→</span> Teams that need a practical solution, not a giant agency engagement</li>
+                    </ul>
                 </div>
-                <div class="care-plan-price">$249<span>/mo</span></div>
+
+                <div style="background: rgba(255,140,66,0.05); border: 1px solid rgba(255,140,66,0.25); border-radius: 16px; padding: 2rem;">
+                    <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-light); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.6rem;">
+                        <span style="color: var(--electric-orange);">✕</span> Probably not a fit
+                    </div>
+                    <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.85rem; color: var(--text-dim); font-size: 0.95rem;">
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: var(--electric-orange); flex-shrink: 0;">→</span> Vague app ideas without a clear budget, scope, or business case</li>
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: var(--electric-orange); flex-shrink: 0;">→</span> "Build the next Uber/Facebook/Amazon" projects</li>
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: var(--electric-orange); flex-shrink: 0;">→</span> Unlimited revisions or open-ended work without scope</li>
+                        <li style="display: flex; gap: 0.6rem;"><span style="color: var(--electric-orange); flex-shrink: 0;">→</span> Projects requiring urgent turnaround without proper planning</li>
+                    </ul>
+                </div>
+
             </div>
 
-            <p class="pricing-note">Final pricing may vary by scope. Third-party costs — including domains, hosting, paid tools, stock assets, and app-store fees — are excluded unless included in a care plan or stated in a written quote.</p>
-
-            <div class="pricing-custom-note" style="margin-top: 1.5rem;">
-                <div>
-                    <strong>Custom Software, AI & Portals</strong>
-                    Automations, dashboards, integrations, and AI-powered tools are quoted after a short discovery call — not anchored to website pricing.
-                </div>
-                <a href="mailto:hello@salzersoftware.com?subject=Custom%20Software%20%2F%20AI%20Discovery%20Call&body=Hi%20Matthew%2C%0A%0AI%27d%20like%20to%20schedule%20a%20discovery%20call%20to%20discuss%20a%20custom%20software%20or%20AI%20project.%0A%0AProject%20Overview%3A%0ATimeline%3A%0A%0AThanks!" class="pricing-custom-cta">Book Discovery Call →</a>
+            <div style="text-align: center; margin-top: 2.5rem;">
+                <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="btn-consultation" style="display: inline-block; margin-bottom: 0.75rem;">
+                    📋 Request a Free Estimate
+                </a>
+                <p class="consultation-note">No pressure. I'll take a look and tell you honestly what makes sense, what doesn't, and what it would likely cost.</p>
             </div>
+
         </div>
     </section>
 
@@ -1861,8 +2079,8 @@
     <section class="case-study-section" id="work">
         <div class="case-study-container">
             <div class="case-study-header">
-                <h2>Our Work</h2>
-                <p>Real solutions delivering real impact</p>
+                <h2>Work Samples</h2>
+                <p>A few examples of what I've built — from small business websites to deeper software projects</p>
             </div>
 
             <div class="case-study-card">
@@ -1895,14 +2113,17 @@
                 <div class="case-study-content">
                     <h3>AI-Powered Cross-Selling for Enterprise Sales</h3>
                     <p>
-                        We built a custom AI lead intelligence engine integrated with Snowflake that surfaces high-value cross-sell opportunities for enterprise sales teams. The system combines multiple business signals into a custom scoring model to rank and prioritize leads. Runs on an automated schedule, delivering fresh insights directly to sales without manual intervention.
+                        Built a custom AI lead intelligence engine integrated with Snowflake that surfaces cross-sell opportunities for enterprise sales teams. Combines multiple business signals into a scoring model, runs on an automated schedule, and delivers prioritized leads without manual intervention.
+                    </p>
+                    <p style="font-size: 0.9rem; color: var(--text-dim); font-style: italic; margin-top: -0.5rem;">
+                        Included here as an example of deeper technical capability — most Brevard small business projects are simpler and more focused.
                     </p>
                     <div class="case-study-highlights">
                         <span class="highlight-tag">Snowflake</span>
                         <span class="highlight-tag">Multi-Factor Scoring</span>
                         <span class="highlight-tag">Automated Scheduling</span>
                         <span class="highlight-tag">Cross-Sell Intelligence</span>
-                        <span class="highlight-tag">Lead Generation</span>
+                        <span class="highlight-tag">Lead Prioritization</span>
                     </div>
                 </div>
             </div>
@@ -1914,10 +2135,10 @@
                 <div class="case-study-content">
                     <h3>Industrial Waste Management Across Three States</h3>
                     <p>
-                        We designed and launched a professional SEO-optimized website for Direct Disposal Solutions, a full-service environmental firm managing hazardous and non-hazardous waste streams for institutions nationwide. The site communicates their multi-location presence across Wisconsin, Tennessee, and South Carolina while driving inbound leads through structured contact CTAs and local schema markup.
+                        We designed and launched a website with SEO-friendly structure for Direct Disposal Solutions, a full-service environmental firm managing hazardous and non-hazardous waste streams for institutions nationwide. The site communicates their multi-location presence across Wisconsin, Tennessee, and South Carolina, with structured contact CTAs and local schema markup to support inbound inquiries.
                     </p>
                     <div class="case-study-highlights">
-                        <span class="highlight-tag">SEO-Optimized</span>
+                        <span class="highlight-tag">SEO-Friendly Structure</span>
                         <span class="highlight-tag">3 Office Locations</span>
                         <span class="highlight-tag">24/7 Emergency Response</span>
                         <span class="highlight-tag">Structured Data</span>
@@ -1937,12 +2158,12 @@
     <!-- Footer / Contact -->
     <footer class="contact" id="contact">
         <div class="contact-content">
-            <h2>Let's Build Something</h2>
-            <p>Website, AI, mobile apps, and custom software for businesses that need practical help getting things built. Based in Melbourne, FL and serving clients nationwide.</p>
+            <h2>Request a Free Estimate</h2>
+            <p>Tell me what you're working on. I'll take a look and let you know honestly what makes sense, what doesn't, and what it would likely cost — no pressure, no commitment.</p>
 
             <div class="contact-links">
-                <a href="mailto:hello@salzersoftware.com?subject=Project%20Quote%20Request&body=Hi%20Matthew%2C%0A%0AI%27d%20like%20to%20discuss%20a%20potential%20project.%0A%0ACompany%3A%0AProject%20Overview%3A%0ATimeline%3A" class="btn-consultation" style="margin-bottom: 0; font-size: 1rem; padding: 1rem 2rem;">
-                    📋 Request a Quote
+                <a href="mailto:hello@salzersoftware.com?subject=Free%20Estimate%20Request&body=Hi%20Matthew%2C%0A%0AI'm%20interested%20in%20getting%20a%20free%20estimate.%0A%0ABusiness%20name%3A%20%0AWebsite%2C%20if%20any%3A%20%0AWhat%20I%20need%20help%20with%3A%20%0ATimeline%3A%20%0ABudget%20range%2C%20if%20known%3A%20" class="btn-consultation" style="margin-bottom: 0; font-size: 1rem; padding: 1rem 2rem;">
+                    📋 Email Matthew for a Free Estimate
                 </a>
                 <a href="mailto:hello@salzersoftware.com?subject=General%20Inquiry" class="contact-link">
                     💬 General Inquiry
@@ -1950,10 +2171,10 @@
             </div>
 
             <div class="location-badge">
-                <span>📍</span> Indialantic, FL · Serving Melbourne, Brevard County & Beyond
+                <span>📍</span> Indialantic, FL · Serving Melbourne, Brevard County & the Space Coast
             </div>
 
-            <p class="local-note">The Space Coast's AI Studio · Face-to-face meetings for Melbourne & Brevard businesses · Remote clients welcome nationwide</p>
+            <p class="local-note">Based in Brevard County · Face-to-face meetings available for local businesses · Remote clients welcome nationwide</p>
 
             <p class="accessibility-note">
                 Accessibility: I aim to make this site usable for all visitors. If you have trouble accessing anything,
