@@ -1,2 +1,3 @@
 # Ignore Visual Studio workspace/cache files
 .vs/
+.vscode/
